@@ -51,13 +51,13 @@ So Rayls is aimed at a specific gap: stablecoin payments on a **public** network
 
 USDr is the stablecoin of the Rayls Public Chain, and the Enygma testnet supports [test RLS and test USDr](https://www.rayls.com/blog/rayls-enygma-public-testnet-pilot). In [Part 3](https://x.com/vigneshwar_009/status/2124267208377594026) I sent RLS. This time I sent the stablecoin.
 
-▶️ **[Watch Video 1: shielding 10 USDr (30 s)](video-1-shield-usdr_1.mp4)**
+▶️ **[Watch Video 1: shielding 10 USDr (30 s)](https://youtu.be/oIEIugoMiXo)**
 
 **Step 1: shield.** I moved 10 test USDr from my public balance into the shared pool. Before I signed, the wallet showed what this step reveals. **Public:** "@vigneshwar shielding 10.0149 $USDr, and the fee." **Auditor:** "That it's yours, and what you do with it." It also gave a warning I hadn't expected: *"Shielding is public: it shows your address and the amount. To stay unlinkable, wait before sending, and don't send the exact amount you shielded."* The explorer agrees. Its Token transfers tab shows **10 USDr leaving my address and arriving in the SharedVault**, plus a 0.025 USDr fee (0.25%).
 
 So I followed the wallet's advice. I waited about 15 minutes and sent **5**, not 10.
 
-▶️ **[Watch Video 2: the private 5 USDr payment (26 s)](video-2-private-usdr-send_1.mp4)**
+▶️ **[Watch Video 2: the private 5 USDr payment (26 s)](https://youtu.be/Zx3kdpGBW80)**
 
 **Step 2: send privately.** I sent 5 USDr to my second account, @vigneshwar2. This time the wallet's summary before signing had three lines:
 
